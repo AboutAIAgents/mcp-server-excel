@@ -1,7 +1,8 @@
 ## Fork 同步记录 · 2026-12-22
 
 - 同步前的 Fork 提交为 [`cea4c3198631d08aaec3592b8a22edbe901383c6`](https://github.com/sbroenne/mcp-server-excel/commit/cea4c3198631d08aaec3592b8a22edbe901383c6)。
-- 当前基于正式发布版 v2.6.13，对应提交为 [`8834f7e332c7e78ed442d1a50970b547b4879329`](https://github.com/sbroenne/mcp-server-excel/commit/8834f7e332c7e78ed442d1a50970b547b4879329)。
+- 回溯版本采用正式发布版 v2.6.13，对应提交为 [`8834f7e332c7e78ed442d1a50970b547b4879329`](https://github.com/sbroenne/mcp-server-excel/commit/8834f7e332c7e78ed442d1a50970b547b4879329)。
+- 当前代码已同步至 sbroenne/mcp-server-excel 的 main 分支提交 [`63db62ae14c66e15add03daba32b34af6504b827`](https://github.com/sbroenne/mcp-server-excel/commit/63db62ae14c66e15add03daba32b34af6504b827)。除本段记录外，文件内容与该提交一致。
 
 ----
 
