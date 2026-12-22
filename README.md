@@ -1,3 +1,10 @@
+## Fork 同步记录 · 2026-12-22
+
+- 同步前的 Fork 提交为 [`cea4c3198631d08aaec3592b8a22edbe901383c6`](https://github.com/sbroenne/mcp-server-excel/commit/cea4c3198631d08aaec3592b8a22edbe901383c6)。
+- 当前基于正式发布版 v2.6.13，对应提交为 [`8834f7e332c7e78ed442d1a50970b547b4879329`](https://github.com/sbroenne/mcp-server-excel/commit/8834f7e332c7e78ed442d1a50970b547b4879329)。
+
+----
+
 # ExcelMcp - MCP Server for Microsoft Excel
 
 [![VS Code Marketplace Installs](https://vsmarketplacebadges.dev/installs-short/sbroenne.excel-mcp.svg?label=VS%20Code%20Installs)](https://marketplace.visualstudio.com/items?itemName=sbroenne.excel-mcp)
